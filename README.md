@@ -6,6 +6,12 @@ Warwick Business School | IB99W0: Blockchain & Distributed Ledger Technologies |
 
 Tessera is an academic proof of concept for a shared electronic bill of lading (eBL) title and financing-claim registry. The contract enforces at most one active financing claim against each registered title within the participating network. It also restricts duplicate title, document hash and cargo identifier registration.
 
+## Interactive simulator
+
+[Launch the Tessera Title Simulator](https://tessera-title-simulator.heroicmallard1.chatgpt.site)
+
+The browser-based demonstration illustrates the title lifecycle, participant roles, legitimate financing and duplicate financing prevention. It is a standalone simulation of the smart contract logic, not a live connection to the Remix VM or a production blockchain.
+
 ## Implementation
 
 - `Tessera.sol`: exact original Solidity implementation tested in Remix on 2–3 December 2026.
